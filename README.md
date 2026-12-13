@@ -87,6 +87,7 @@
 - **[UK Biobank](https://www.ukbiobank.ac.uk/)** - A large-scale biomedical database for research.
 - **[OpenNeuro](https://openneuro.org/)** - Neuroimaging datasets for research purposes.
 - **[TCGA (The Cancer Genome Atlas)](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)** - Genomic data for cancer research.
+- **[Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning)** - Open CC-BY-4.0 deterministic clinical reasoning and WHO ATC drug-interaction KnowledgeModules (34,658 RDF triples, OTC decompositions, PHPT/NHPT rules).
 
 ## Ethics and Governance
 
