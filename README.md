@@ -84,6 +84,7 @@
 
 - **[MIMIC-III](https://mimic.mit.edu/)** - A publicly available dataset of anonymized health records.
 - **[NIH Chest X-ray Dataset](https://www.nhlbi.nih.gov/science/nih-chest-x-ray-dataset)** - A dataset for developing AI in radiology.
+- **[Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning)** - Open CC-BY-4.0 dataset of structured clinical guideline rules and WHO ATC drug-interaction ontologies in YAML/RDF format.
 - **[UK Biobank](https://www.ukbiobank.ac.uk/)** - A large-scale biomedical database for research.
 - **[OpenNeuro](https://openneuro.org/)** - Neuroimaging datasets for research purposes.
 - **[TCGA (The Cancer Genome Atlas)](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga)** - Genomic data for cancer research.
