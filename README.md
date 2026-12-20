@@ -28,6 +28,8 @@
 
 ## General Resources
 
+- **[OpiCalc Mastra reference tools](https://github.com/jjingofarouk/opicalc-api-examples/tree/main/mastra-tools)** - Server-side Mastra tools for searching clinical drug references and guidelines and looking up recorded drug interactions through the OpiCalc API.
+
 - **[What is AI in Healthcare?](https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare)** - Overview of AI applications in healthcare.
 - **[World Health Organization (WHO) on AI](https://www.who.int/)** - Articles and guidelines on using AI in healthcare.
 - **[AI4Health](https://ai4health.org/)** - Resources and tools for advancing AI in healthcare.
