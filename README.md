@@ -98,6 +98,7 @@
 ## Educational Resources
 
 - **[Coursera: AI for Medicine](https://www.coursera.org/specializations/ai-for-medicine)** - Courses on AI applications in diagnostics and treatment.
+- [Health Vietnam](https://healthvietnam.com) — Multilingual clinical reference platform offering 60 evidence-based medical calculators, 52 health quizzes across 28 specialties, 5 Agent Skills, and a zero-auth read-only MCP/A2A endpoint for AI assistants (educational reference only, Zero-PHI).
 - **[MIT OpenCourseWare: AI in Healthcare](https://ocw.mit.edu/)** - Free resources for learning AI in medical applications.
 - **[Stanford Medicine AI Program](https://aimi.stanford.edu/)** - A program exploring AI applications in medicine.
 - **[Deep Learning for Healthcare](https://www.deeplearning.ai/)** - Educational content on using deep learning in healthcare.
