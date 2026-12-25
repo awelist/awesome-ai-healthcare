@@ -30,6 +30,7 @@
 
 - **[What is AI in Healthcare?](https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare)** - Overview of AI applications in healthcare.
 - **[World Health Organization (WHO) on AI](https://www.who.int/)** - Articles and guidelines on using AI in healthcare.
+- **[MedResearch AI](https://medresearch-ai.org/)** - Biomedical research workspace with MedDiscovery for candidate hypotheses and Hypothesis Hub for scientific discussion.
 - **[AI4Health](https://ai4health.org/)** - Resources and tools for advancing AI in healthcare.
 
 ## Medical Imaging
